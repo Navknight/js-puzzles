@@ -1,0 +1,13 @@
+# strong hypotheses + giant routed through the centre (forced by its main-diagonal mirror)
+giant 37 D 0
+...........
+.....rrr...
+...g.rAr...
+..gggrrr...
+...ggggggg.
+....gPPPg.M
+....g..Pg.g
+....g..Pg.g
+....ggggggg
+.....L..g..
+....LLggg..
